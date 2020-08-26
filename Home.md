@@ -1,2 +1,2 @@
 # KU Poll
-This is program is using for done the poll and survey for any user that need to collect any data.
+This is program is using for doing the poll and survey for any user that needs to collect any data.
