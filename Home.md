@@ -6,3 +6,7 @@ This is my documents:
 
 - [Requirements](https://github.com/james31366/ku-polls/wiki/Requirements)
 - [Visions of KU Polls](https://github.com/james31366/ku-polls/wiki/Visions-of-KU-Poll)
+
+## Plans for this project
+
+[Iteration 1 Plans](https://github.com/james31366/ku-polls/wiki/Iteration-1-Plan)
