@@ -1,6 +1,6 @@
 # Iteration 1 Plan
 
-**Goal**: a working web app that displays poll questions, allows a visitor to select a poll question and choose a response. Application correctly counts number of "votes" for each response and displays a summary of them for a selected poll question.
+**Goal**: a working web app that displays poll questions, allows a visitor to select a poll question and choose a response. The application correctly counts the number of "votes" for each response and displays a summary of them for a selected poll question.
 
 ## Features
 
@@ -16,17 +16,17 @@
 All tasks should be recorded on Project Board for Iteration 1.
 
 1. Create a task board on Github for this iteration, and enter tasks.
-2. Create a polls application with Question and Choice model classes (Tutorial part 2).
-3. Design the UI and navigation. We need:
+2. Create a poll application with Question and Choice model classes (Tutorial part 2).
+3. Design UI and navigation. We need:
     * home page (index) displays a list of poll questions with links to each question
     * question detail page displays poll question and list of choices with a way of selecting a choice
     * results page displays vote totals for a particular question, with navigation links
 4. Implement the view for home page and start of question detail page (Tutorial part 3)
-5. Implement a web form for question detail page, and back-end to handle the form submission and record a vote (Tutorial part 4)
+5. Implement a web form for the question detail page, and back-end to handle the form submission and record a vote (Tutorial part 4)
 6. Write Unit Tests (Tutorial part 5)
-    * test that question is not displayed before starting date (pub_date)
+    * test that question is not displayed before the starting date (pub_date)
     * test that question is displayed after the pub_date
-    * test that index page displays correctly even if no poll questions available
+    * test that the index page displays correctly even if no poll questions available
     * test that "votes" are counted correctly - this is not in the tutorial
 7. Add CSS styling (Tutorial part 6)
 8. Add at least 2 interesting questions to the application.
@@ -34,11 +34,11 @@ All tasks should be recorded on Project Board for Iteration 1.
 
 ## Evaluation Criteria
 
-1. Application runs, displays list of current poll questions, allows voting on a question, shows vote totals for each answer to a question.
-2. Application passes all unit tests.
+1. The application runs display a list of current poll questions, allow voting on a question, shows vote totals for each answer to a question.
+2. The application passes all unit tests.
 3. All navigation links work correctly.
-4. Application has some CSS styling and text is easy to read.
-5. Application has at least 2 interesting questions. No dumb questions like "What's up?", "How do you feel?".
+4. The application has some CSS styling and text is easy to read.
+5. The application has at least 2 interesting questions. No dumb questions like "What's up?", "How do you feel?".
 6. All code committed to Github on iteration1 branch and merged into master.
 
 >[Back to Home](https://github.com/james31366/ku-polls/wiki)
