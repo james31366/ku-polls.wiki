@@ -29,8 +29,6 @@ All tasks should be recorded on Project Board for [Iteration 1](https://github.c
     * test that the index page displays correctly even if no poll questions available
     * test that "votes" are counted correctly - this is not in the tutorial
 7. Add CSS styling (Tutorial part 6)
-8. Add at least 2 interesting questions to the application.
-    * Delete "what's up" question.
 
 ## Evaluation Criteria
 
