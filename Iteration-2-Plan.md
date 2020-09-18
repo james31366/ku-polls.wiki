@@ -29,9 +29,7 @@ Create unit tests for `is_published` and `can_vote`.
 
 ## Tasks
 
-All tasks should be recorded on Project Board for [Iteration 1](https://github.com/james31366/ku-polls/projects/1).
-
-to be added
+All tasks should be recorded on Project Board for [Iteration 2](https://github.com/james31366/ku-polls/projects/3).
 
 ## Evaluation Criteria
 
