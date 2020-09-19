@@ -9,8 +9,8 @@
 2. In the Question class, add two methods:
     * `is_published` returns true if the current date is on or after the question’s publication date
     * `can_vote` returns true if voting is currently allowed for this question
-Create unit tests for `is_published` and `can_vote`.
-3. If someone navigates to the polls detail page for a poll where voting is not allowed, redirect them to the polls index page and show an error message.
+3. Create unit tests for `is_published` and `can_vote`.
+4. If someone navigates to the polls detail page for a poll where voting is not allowed, redirect them to the polls index page and show an error message.
     * Suggest you use the “Django Messages Framework” for this. It’s simpler than passing an error_message via the context.
     * [Messages Framework](https://cpske.github.io/ISP/django/messages-framework/) is shown in [topics list](https://cpske.github.io/ISP/) on class github.io site.
 5. Improve navigation.
