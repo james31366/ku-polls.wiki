@@ -10,3 +10,4 @@ This is my documents:
 ## Plans for this project
 
 [Iteration 1 Plans](https://github.com/james31366/ku-polls/wiki/Iteration-1-Plan)
+[Iteration 2 Plans](https://github.com/james31366/ku-polls/wiki/Iteration-2-Plan)
