@@ -8,4 +8,4 @@
 6. Voting or modifying an existing vote is not allowed after the closing date.
 7. The polls/survey question and results can still be viewed after the closing date.
 
->[Back to Home](https://github.com/james31366/ku-polls/wiki)
+> [Back to Home](https://github.com/james31366/ku-polls/wiki)

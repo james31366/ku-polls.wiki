@@ -18,19 +18,19 @@ All tasks should be recorded on Project Board for [Iteration 1](https://github.c
 1. Create a task board on Github for this iteration, and enter tasks.
 2. Create a poll application with `Question` and `Choice` model classes (Tutorial part 2).
 3. Design UI and navigation. We need:
-    * home page (index) displays a list of poll questions with links to each question
-    * question detail page displays poll question and list of choices with a way of selecting a choice
-    * results page displays vote totals for a particular question, with navigation links
+   - home page (index) displays a list of poll questions with links to each question
+   - question detail page displays poll question and list of choices with a way of selecting a choice
+   - results page displays vote totals for a particular question, with navigation links
 4. Implement the view for home page and start of question detail page (Tutorial part 3)
 5. Implement a web form for the question detail page, and back-end to handle the form submission and record a vote (Tutorial part 4)
 6. Write Unit Tests (Tutorial part 5)
-    * test that question is not displayed before the starting date (`pub_date`)
-    * test that question is displayed after the `pub_date`
-    * test that the index page displays correctly even if no poll questions available
-    * test that "votes" are counted correctly - this is not in the tutorial
+   - test that question is not displayed before the starting date (`pub_date`)
+   - test that question is displayed after the `pub_date`
+   - test that the index page displays correctly even if no poll questions available
+   - test that "votes" are counted correctly - this is not in the tutorial
 7. Add CSS styling (Tutorial part 6)
 8. Add at least 2 interesting questions to the application.
-    * Delete "what's up" question.
+   - Delete "what's up" question.
 
 ## Evaluation Criteria
 
@@ -45,4 +45,4 @@ All tasks should be recorded on Project Board for [Iteration 1](https://github.c
 
 to be added.
 
->[Back to Home](https://github.com/james31366/ku-polls/wiki)
+> [Back to Home](https://github.com/james31366/ku-polls/wiki)
