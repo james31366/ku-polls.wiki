@@ -15,6 +15,7 @@
     - all log messages with date time.
     - log to the console.
     - use loggers.
+6. Test all-new features and separate files for each class of tests.
 
 ## Tasks
 
