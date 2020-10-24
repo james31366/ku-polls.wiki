@@ -19,7 +19,7 @@
 
 ## Tasks
 
-All tasks should be recorded on Project Board for [Iteration 3](https://github.com/james31366/ku-polls/projects/1).
+All tasks should be recorded on Project Board for [Iteration 3](https://github.com/james31366/ku-polls/projects/4).
 
 
 ## Evaluation Criteria
